@@ -1,1 +1,2 @@
-![index.js](https://ibb.co/N7f9M6v)Welcome to the alquiler-contenedor wiki!
+![index.js](https://i.ibb.co/M9KcmDv/index-capture.png)
+Welcome to the alquiler-contenedor wiki!
